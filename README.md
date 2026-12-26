@@ -16,17 +16,17 @@ I maintain several ongoing research and independent development projects in priv
 
 ## Selected projects
 
+### [MoTrPAC Knowledge Graph](https://github.com/Stanford-Bioinformatics-Center/multiomics-hackathon-2026-track-4)
+🏆 Second place — Stanford Multi-Omics Hackathon, 2026.
+
+Led a four-member team working on knowledge graph-based integration of multi-omics data.
+
 ### [DEELIG](https://github.com/asadahmedtech/DEELIG)
 Deep learning for protein–ligand binding affinity prediction.
 
 Co-developer and co-first author. Co-designed the structural training dataset architecture, selected molecular descriptors and co-developed the computational feature-extraction pipeline including some scripts. Development began in 2018–2019.
 
 [Publication (2021)](https://doi.org/10.1177/11779322211030364)
-
-### [MoTrPAC Knowledge Graph](https://github.com/Stanford-Bioinformatics-Center/multiomics-hackathon-2026-track-4)
-🏆 Second place — Stanford Multi-Omics Hackathon, 2026.
-
-Led a four-member team working on knowledge graph-based integration of multi-omics data.
 
 ### Biomolecular dynamics and molecular recognition
 
